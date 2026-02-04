@@ -280,3 +280,11 @@ Have removed "yes" from these in 7CULT+ and 7CULTGEN.
 
 
 Total number of 7CultGen agreements 1935-1980 is now: 1363. (Total, 1935-1999=1748)
+
+...
+__4 February 2026__
+More duplicates. At this point I am just recording their existence, not removing them quite yet.
+
+- Austria-Italy 14 March 1952 (403115, source: ABGB) is a duplicate of Austria-Italy 14 March 1952 (123229, source: UNTS).
+- Austria-Italy 14 March 1953 (435035, source: ITGU) seems to be a duplicate of the 1952 one, with a mistaken last number.
+
